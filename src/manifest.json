@@ -1,0 +1,41 @@
+{
+  "manifest_version": 1,
+  "version": 1,
+  "type": "APP",
+  "desktop": {
+    "js": [
+      "js/vendor/react.production.min.js",
+      "js/vendor/react-dom.production.min.js",
+      "js/desktop.js"
+    ],
+    "css": [
+      "css/51-modern-default.css",
+      "css/desktop.css"
+    ]
+  },
+  "icon": "image/icon.png",
+  "homepage_url": {
+    "ja": "https://ultrathink.notion.site/kintone-Dify-2903ffe252ce808ba413dbb0505becf8",
+    "en": "https://ultrathink.notion.site/kintone-Dify-2903ffe252ce808ba413dbb0505becf8"
+  },
+  "config": {
+    "html": "html/config.html",
+    "js": [
+      "js/config.js"
+    ],
+    "css": [
+      "css/51-modern-default.css",
+      "css/config.css"
+    ],
+    "required_params": [
+    ]
+  },
+  "name": {
+    "ja": "Difyチャット呼び出し",
+    "en": "kintone-dify-chat-messages-plugin"
+  },
+  "description": {
+    "ja": "DifyのチャットメッセージAPIを呼び出すプラグインです",
+    "en": "This kintone plugin lets you interact with the Dify chat flow."
+  }
+}

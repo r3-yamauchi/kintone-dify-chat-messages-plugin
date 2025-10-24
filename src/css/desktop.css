@@ -1,0 +1,92 @@
+/*
+ * where: kintone レコード詳細画面（デスクトップ）
+ * what: Dify 呼び出しパネルと結果表示のスタイル
+ * why: 操作と結果を明確にし、既存画面と調和させる
+ */
+
+.dify-chat-messages-plugin-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 640px;
+  margin: 0;
+  padding: 16px 18px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+}
+
+.dify-chat-messages-plugin-form {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.dify-chat-messages-plugin-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  resize: vertical;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  flex: 1;
+}
+
+.dify-chat-messages-plugin-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.dify-chat-messages-plugin-button {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  box-shadow: 0 2px 4px rgba(37, 99, 235, 0.25);
+  align-self: flex-start;
+  margin-top: 10px;
+}
+
+.dify-chat-messages-plugin-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+  opacity: 0.75;
+}
+
+.dify-chat-messages-plugin-button:not(:disabled):hover {
+  background-color: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(29, 78, 216, 0.3);
+}
+
+.dify-chat-messages-plugin-button:not(:disabled):active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(29, 78, 216, 0.25);
+}
+
+.dify-chat-messages-plugin-stream-viewer {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 13px;
+  line-height: 1.6;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  min-height: 72px;
+  width: 100%;
+}

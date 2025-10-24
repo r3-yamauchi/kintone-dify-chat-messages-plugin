@@ -1,0 +1,25 @@
+{
+  "name": "kintone-dify-chat-messages-plugin",
+  "description": "kintone plugin for the Dify chat flow",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "kintone-plugin-packer --ppk private.ppk --out dist/plugin.zip src",
+    "upload": "kintone-plugin-uploader dist/plugin.zip --watch --waiting-dialog-ms 3000"
+  },
+  "keywords": [
+    "kintone",
+    "dify"
+  ],
+  "author": {
+    "name": "r3-yamauchi",
+    "url": "https://www.r3it.com/blog/author/yamauchi"
+  },
+  "license": "AGPL-3.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@kintone/plugin-packer": "^9.0.0",
+    "@kintone/plugin-uploader": "^10.0.0"
+  }
+}

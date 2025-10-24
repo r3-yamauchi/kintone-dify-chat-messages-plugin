@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>プラグイン設定</title>
+</head>
+<body>
+  <div class="ai-plugin-config-container">
+    <div class="config-section">
+      <div class="form-group">
+        <label for="difyBaseUrl">Dify API ベース URL</label>
+        <input id="difyBaseUrl" class="form-control" type="url" placeholder="https://api.dify.ai">
+      </div>
+      <div class="form-group">
+        <label for="difyApiKey">Dify API キー</label>
+        <input id="difyApiKey" class="form-control" type="password" placeholder="例: app-xxxxxxxxxxxxxxxx">
+      </div>
+    </div>
+    <div class="config-section">
+      <div class="form-group">
+        <label for="systemPrompt">システムプロンプト</label>
+        <textarea id="systemPrompt" class="form-control" rows="6" placeholder="例：あなたは親切で思慮深いアシスタントです。ユーザー入力に対して丁寧に回答してください。"></textarea>
+        <small class="help-text">空白の場合は既定のプロンプトが使用されます。</small>
+      </div>
+    </div>
+    <div class="button-container">
+      <button type="button" id="plugin-submit" class="btn btn-primary">保存</button>
+      <button type="button" id="plugin-cancel" class="btn btn-default">キャンセル</button>
+    </div>
+  </div>
+</body>
+</html>
